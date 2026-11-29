@@ -160,6 +160,7 @@
   ],
   "menus": [
     {
+      "showIf": "{id_firmware_version} >= 1",
       "label": "Indicators",
       "content": [
         {
