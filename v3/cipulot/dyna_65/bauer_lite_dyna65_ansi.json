@@ -11,6 +11,7 @@
     "qmk_rgblight",
     {
       "label": "Switch Configuration",
+      "icon": "switch-icon",
       "content": [
         {
           "label": "Actuation",
@@ -135,6 +136,7 @@
     },
     {
       "label": "Tap Dance",
+      "icon": "tap-dance-icon",
       "content": [
         {
           "label": "Tap Dance 0 - TD(0)",
@@ -636,6 +638,7 @@
     },
     {
       "label": "Combos",
+      "icon": "combos-icon",
       "content": [
         {
           "label": "Combo 0",
@@ -1001,6 +1004,7 @@
     },
     {
       "label": "SOCD",
+      "icon": "socd-icon",
       "content": [
         {
           "label": "SOCD Settings",
@@ -1119,6 +1123,7 @@
     },
     {
       "label": "DKS",
+      "icon": "dks-icon",
       "content": [
         {
           "label": "DKS General Settings",
@@ -5972,6 +5977,7 @@
     },
     {
       "label": "Controller",
+      "icon": "controller-icon",
       "content": [
         {
           "label": "General",
@@ -6202,6 +6208,7 @@
     },
     {
       "label": "QMK Settings",
+      "icon": "qmk-settings-icon",
       "content": [
         {
           "label": "Grave Escape",
@@ -6487,6 +6494,7 @@
     },
     {
       "label": "System",
+      "icon": "gears-icon",
       "content": [
         {
           "label": "Maintenance",

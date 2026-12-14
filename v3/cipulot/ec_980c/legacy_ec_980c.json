@@ -103,6 +103,7 @@
     },
     {
       "label": "Switch Configuration",
+      "icon": "switch-icon",
       "content": [
         {
           "label": "Actuation",

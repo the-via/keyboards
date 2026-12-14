@@ -164,6 +164,7 @@
     {
       "showIf": "{id_firmware_version} >= 1",
       "label": "Advanced Features",
+      "icon": "sliders-icon",
       "content": [
         {
           "label": "SOCD",
@@ -282,6 +283,7 @@
     },
     {
       "label": "Tap Dance",
+      "icon": "tap-dance-icon",
       "content": [
         {
           "label": "Tap Dance 0 - TD(0)",
@@ -784,6 +786,7 @@
     },
     {
       "label": "Combos",
+      "icon": "combos-icon",
       "content": [
         {
           "label": "Combo 0",
@@ -1150,6 +1153,7 @@
     },
     {
       "label": "QMK Settings",
+      "icon": "qmk-settings-icon",
       "content": [
         {
           "label": "Grave Escape",
@@ -1437,6 +1441,7 @@
     {
       "showIf": "{id_firmware_version} >= 2",
       "label": "Board System",
+      "icon": "gears-icon",
       "content": [
         {
           "label": "Board Maintenance",
