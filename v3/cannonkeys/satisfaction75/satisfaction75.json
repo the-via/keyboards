@@ -28,6 +28,7 @@
     "qmk_backlight",
     {
       "label": "Custom Features",
+      "icon": "sliders-icon",
       "content": [
         {
           "label": "General",

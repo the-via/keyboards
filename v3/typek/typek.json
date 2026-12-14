@@ -11,6 +11,7 @@
     "qmk_rgblight",
     {
       "label": "Indicators",
+      "icon": "light-indicator-icon",
       "content": [
         {
           "label": "Right indicator",

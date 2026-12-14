@@ -89,6 +89,7 @@
     },
     {
       "label": "Indicators",
+      "icon": "light-indicator-icon",
       "content": [
         {
           "label": "Caps Lock",

@@ -9,6 +9,7 @@
   "menus": [
     {
       "label": "Indicators",
+      "icon": "light-indicator-icon",
       "content": [
         {
           "label": "Left indicator",
